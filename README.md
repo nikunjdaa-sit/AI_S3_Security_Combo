@@ -3,15 +3,15 @@ AI-powered image moderation on AWS — Amazon Rekognition analyzes S3-stored ima
 
 # AI + S3 Security Combo
 
-**Amazon Rekognition · Amazon S3 · AWS IAM · Free Tier · No Code**
+**Amazon Rekognition · Amazon S3 · AWS IAM · Free Tier**
 
-> AI-powered image analysis layered on top of a least-privilege S3 security architecture — the exact pattern real content platforms use to screen user-uploaded media before serving it to end users.
+AI-powered image analysis layered on top of a least-privilege S3 security architecture — the exact pattern real content platforms use to screen user-uploaded media before serving it to end users.
 
 ---
 
 ## Architecture
 
-![Architecture Diagram](./architecture.svg)
+|Architecture Diagram|![image link](https://github.com/nikunjdaa-sit/AI_S3_Security_Combo/blob/529b0cb9e842e6a0f2a8c5e0f7346fb4d3760f51/architecture.jpg)
 
 ---
 
@@ -30,6 +30,10 @@ This project extends a secured S3 storage architecture with Amazon Rekognition t
 | AWS IAM | Least-privilege role: S3 read + Rekognition access only | Always Free |
 
 ---
+
+## Tags
+
+`Amazon Rekognition` `Content Moderation` `Computer Vision` `S3 Security` `IAM Role` `Least Privilege` `AI/ML Services` `Object Detection` `OCR` `Cloud Architecture` `AWS Free Tier` `No Code`
 
 ## Architecture Layers
 
@@ -96,9 +100,13 @@ AI moderation is probabilistic, not deterministic. Key tradeoffs:
 
 ---
 
-## Tags
 
-`Amazon Rekognition` `Content Moderation` `Computer Vision` `S3 Security` `IAM Role` `Least Privilege` `AI/ML Services` `Object Detection` `OCR` `Cloud Architecture` `AWS Free Tier` `No Code`
 
 ##Screenshot
-|1| |
+|1| |S3 IMAGE UPLOAD|![image link](https://github.com/nikunjdaa-sit/AI_S3_Security_Combo/blob/529b0cb9e842e6a0f2a8c5e0f7346fb4d3760f51/Screenshot%202026-06-21%20193814.png)
+|2| |S3 BUCKET VERSIONING|![IMAGE LINK](https://github.com/nikunjdaa-sit/AI_S3_Security_Combo/blob/529b0cb9e842e6a0f2a8c5e0f7346fb4d3760f51/Screenshot%202026-06-21%20201949.png)
+|3| |S3 BUCKET ACCESS BLOCK|![IMAGE LINK](https://github.com/nikunjdaa-sit/AI_S3_Security_Combo/blob/529b0cb9e842e6a0f2a8c5e0f7346fb4d3760f51/Screenshot%202026-06-21%20202011.png)
+|4| |IAM ROLES POLICIES|![IMAGE LINK](https://github.com/nikunjdaa-sit/AI_S3_Security_Combo/blob/529b0cb9e842e6a0f2a8c5e0f7346fb4d3760f51/Screenshot%202026-06-21%20201848.png)
+|5| |AMAZON REKOGNITION| |1. IMAGE MODERATION|![IMAGE LINK](https://github.com/nikunjdaa-sit/AI_S3_Security_Combo/blob/529b0cb9e842e6a0f2a8c5e0f7346fb4d3760f51/Screenshot%202026-06-21%20200427.png)|2. IMAGE MODERATION|![IMAGE LINK](https://github.com/nikunjdaa-sit/AI_S3_Security_Combo/blob/529b0cb9e842e6a0f2a8c5e0f7346fb4d3760f51/Screenshot%202026-06-21%20200548.png)
+|6| |AMAZON REKOGNITION| |1. LABEL DETECTION|![IMAGE LINK](https://github.com/nikunjdaa-sit/AI_S3_Security_Combo/blob/529b0cb9e842e6a0f2a8c5e0f7346fb4d3760f51/Screenshot%202026-06-21%20200751.png)|2. LABEL DETECTION|![IMAGE LINK](https://github.com/nikunjdaa-sit/AI_S3_Security_Combo/blob/529b0cb9e842e6a0f2a8c5e0f7346fb4d3760f51/Screenshot%202026-06-21%20200916.png)
+|7| |AMAZON REKOGNITION| |1. TEXT IN IMAGE|![IMAGE LINK](https://github.com/nikunjdaa-sit/AI_S3_Security_Combo/blob/529b0cb9e842e6a0f2a8c5e0f7346fb4d3760f51/Screenshot%202026-06-21%20201007.png)|2. TEXT IN IMAGE|![IMAGE LINK](https://github.com/nikunjdaa-sit/AI_S3_Security_Combo/blob/529b0cb9e842e6a0f2a8c5e0f7346fb4d3760f51/Screenshot%202026-06-21%20201022.png)
